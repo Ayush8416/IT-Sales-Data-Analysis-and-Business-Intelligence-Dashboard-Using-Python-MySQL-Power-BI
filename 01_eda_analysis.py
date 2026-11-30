@@ -1,7 +1,4 @@
-"""
-STEP 1: Python me data analysis (EDA - Exploratory Data Analysis)
-Run:  python 01_eda_analysis.py
-"""
+
 import pandas as pd
 import matplotlib
 matplotlib.use("Agg")         
@@ -47,7 +44,6 @@ df["Year"] = df["OrderDate"].dt.year
 df["Month"] = df["OrderDate"].dt.to_period("M").astype(str)
 df["ProfitMargin%"] = (df["Profit"] / df["SalesAmount"] * 100).round(2)
 
-# Sirf Delivered orders ko real revenue maana jaata hai
 delivered = df[df["OrderStatus"] == "Delivered"]
 
 print("\n===== KPI (Delivered orders) =====")
